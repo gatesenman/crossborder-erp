@@ -29,6 +29,8 @@ Source is at the repository root. This repository does not include installers. P
 cd server && npm install
 cd ../web && npm install && npm run build    # output in web/dist
 
+```
+
 ## Screenshots
 
 ![Dashboard](screenshots/02-dashboard.png)

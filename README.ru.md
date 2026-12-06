@@ -29,6 +29,8 @@
 cd server && npm install
 cd ../web && npm install && npm run build    # вывод в web/dist
 
+```
+
 ## Снимки экрана
 
 ![Панель](screenshots/02-dashboard.png)
