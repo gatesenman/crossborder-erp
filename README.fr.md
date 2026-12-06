@@ -29,6 +29,8 @@ Les sources sont à la racine du dépôt. Ce dépôt ne contient pas d'installeu
 cd server && npm install
 cd ../web && npm install && npm run build    # sortie dans web/dist
 
+```
+
 ## Captures d'écran
 
 ![Tableau de bord](screenshots/02-dashboard.png)

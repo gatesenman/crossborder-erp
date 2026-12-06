@@ -29,6 +29,8 @@ O código está na raiz do repositório. Este repositório não inclui instalado
 cd server && npm install
 cd ../web && npm install && npm run build    # saída em web/dist
 
+```
+
 ## Capturas de ecrã
 
 ![Painel](screenshots/02-dashboard.png)

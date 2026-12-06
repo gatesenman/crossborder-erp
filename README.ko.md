@@ -29,6 +29,8 @@
 cd server && npm install
 cd ../web && npm install && npm run build    # 출력은 web/dist
 
+```
+
 ## 스크린샷
 
 ![대시보드](screenshots/02-dashboard.png)

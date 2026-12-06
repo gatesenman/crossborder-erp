@@ -29,6 +29,8 @@
 cd server && npm install
 cd ../web && npm install && npm run build    # 出力は web/dist
 
+```
+
 ## スクリーンショット
 
 ![ダッシュボード](screenshots/02-dashboard.png)

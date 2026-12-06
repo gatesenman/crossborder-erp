@@ -29,6 +29,8 @@ Der Quellcode liegt im Wurzelverzeichnis des Repositories. Dieses Repository ent
 cd server && npm install
 cd ../web && npm install && npm run build    # Ausgabe in web/dist
 
+```
+
 ## Screenshots
 
 ![Dashboard](screenshots/02-dashboard.png)
